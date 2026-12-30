@@ -154,16 +154,16 @@ export default function TestimonialsSection() {
           </button>
 
           {/* Testimonial carousel */}
-          <div className="flex justify-center items-center gap-4 mb-8 overflow-hidden px-4 h-[400px] md:h-[350px]">
+          <div className="flex justify-center items-center gap-4 mb-8 overflow-hidden px-0 md:px-4 min-h-[380px] sm:min-h-[350px] md:min-h-0 md:h-[350px]">
             {visibleTestimonials.map((testimonial, index) => (
               <div
                 key={testimonial.id}
                 className={`
-                  bg-[#00418d] rounded-lg text-white transition-all duration-500 flex flex-col justify-start
+                  bg-[#00418d] rounded-lg text-white transition-all duration-500 flex-col justify-start
                   ${
                     index === 1
-                      ? "w-full md:w-[50%] h-[350px] p-6 z-20 shadow-lg"
-                      : "w-0 md:w-[25%] h-[250px] p-3 opacity-70 z-10 shadow-md"
+                      ? "flex w-full md:w-[50%] h-auto min-h-[380px] sm:min-h-[350px] md:h-[350px] p-5 sm:p-6 z-20 shadow-lg"
+                      : "hidden md:flex md:w-[25%] h-[250px] p-3 opacity-70 z-10 shadow-md"
                   }
                 `}
               >
